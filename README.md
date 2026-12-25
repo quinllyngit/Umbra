@@ -15,7 +15,7 @@ Quadro investigativo e bloco de notas em overlay para Windows, abertos a qualque
 2. Extraia em uma pasta própria, fora de "Arquivos de Programas".
 3. Execute o `.exe`.
 
-O Windows pode exibir um alerta porque o programa não tem assinatura digital. As duas versões usam o mesmo atalho, então abra uma de cada vez.
+Na primeira abertura, o Windows pode exibir "O Windows protegeu o computador", porque o programa não tem assinatura digital. Clique em **Mais informações** → **Executar assim mesmo**. As duas versões usam o mesmo atalho, então abra uma de cada vez.
 
 ## Umbra
 
