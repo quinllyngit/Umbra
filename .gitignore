@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+build/
+dist/
+*.exe
+*.zip
+
+# Dados pessoais criados pelos apps
+boards/
+[Nn]otes/
